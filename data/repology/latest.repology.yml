@@ -47,6 +47,17 @@
     - jaredmontoya@github
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: whichllm
+  visiblename: whichllm
+  version: 0.6.8
+  origversion: null
+  status: outdated
+  summary: Find the local LLM that actually runs and performs best on your hardware
+  maintainers:
+    - jaredmontoya@github
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: whichllm
   visiblename: whichllm
