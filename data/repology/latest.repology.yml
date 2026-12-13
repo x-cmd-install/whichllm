@@ -26,9 +26,9 @@
   srcname: llm/whichllm
   binname: whichllm
   visiblename: whichllm
-  version: 0.6.9
+  version: 0.6.10
   origversion: null
-  status: outdated
+  status: newest
   summary: Find the best LLM that runs on your hardware
   maintainers:
     - oytech@github
@@ -61,9 +61,9 @@
 - repo: nix_unstable
   srcname: whichllm
   visiblename: whichllm
-  version: 0.6.9
+  version: 0.6.10
   origversion: null
-  status: outdated
+  status: newest
   summary: Find the local LLM that actually runs and performs best on your hardware
   maintainers:
     - jaredmontoya@github
