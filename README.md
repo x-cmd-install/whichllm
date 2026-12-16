@@ -35,7 +35,7 @@ Total: **42,452** lines of code across **247** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,932 · **Forks**: 386 · **Open issues**: 85 · **Contributors**: 36
+- **Stars**: 6,933 · **Forks**: 386 · **Open issues**: 85 · **Contributors**: 36
 
 ## Totals (cumulative)
 
@@ -45,12 +45,12 @@ Total: **42,452** lines of code across **247** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 2 | 17 | 3 | 1 | 3 | 9 |
-| last60d | 2026-10-16 | 13 | 135 | 3 | 4 | 7 | 125 |
-| 90d | 2026-09-16 | 17 | 144 | 3 | 7 | 8 | 136 |
-| last180d | 2026-06-18 | 23 | 177 | 3 | 22 | 8 | 182 |
-| 360d | 2025-12-20 | 34 | 231 | 3 | 77 | 8 | 378 |
-| last720d | 2024-12-25 | 34 | 231 | 3 | 77 | 8 | 479 |
+| 30d | 2026-11-16 | 2 | 17 | 3 | 1 | 3 | 9 |
+| last60d | 2026-10-17 | 13 | 135 | 3 | 4 | 7 | 125 |
+| 90d | 2026-09-17 | 17 | 144 | 3 | 7 | 8 | 136 |
+| last180d | 2026-06-19 | 21 | 176 | 3 | 22 | 8 | 182 |
+| 360d | 2025-12-21 | 34 | 231 | 3 | 77 | 8 | 378 |
+| last720d | 2024-12-26 | 34 | 231 | 3 | 77 | 8 | 479 |
 
 ## Improve this data
 
@@ -61,4 +61,4 @@ Install metadata for whichllm lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:09:40Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T11:32:19Z._
