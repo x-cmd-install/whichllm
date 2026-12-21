@@ -35,22 +35,30 @@ Total: **42,452** lines of code across **247** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,936 · **Forks**: 389 · **Open issues**: 86 · **Contributors**: 36
+- **Stars**: 6,940 · **Forks**: 389 · **Open issues**: 86 · **Contributors**: 36
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 232 · **Open PRs**: 4 · **Closed issues**: 77 · **Open issues**: 9 · **Commits**: 479
+- **Releases**: 34 · **Merged PRs**: 232 · **Open PRs**: 6 · **Closed issues**: 77 · **Open issues**: 9 · **Commits**: 479
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 10 | 4 | 0 | 4 | 9 |
-| last60d | 2026-10-21 | 12 | 134 | 4 | 3 | 7 | 125 |
-| 90d | 2026-09-21 | 14 | 138 | 4 | 6 | 9 | 136 |
-| last180d | 2026-06-23 | 21 | 173 | 4 | 17 | 9 | 182 |
-| 360d | 2025-12-25 | 34 | 231 | 4 | 77 | 9 | 378 |
-| last720d | 2024-12-30 | 34 | 231 | 4 | 77 | 9 | 479 |
+| 30d | 2026-11-21 | 1 | 10 | 6 | 0 | 4 | 9 |
+| last60d | 2026-10-22 | 12 | 134 | 6 | 3 | 7 | 125 |
+| 90d | 2026-09-22 | 14 | 138 | 6 | 6 | 9 | 136 |
+| last180d | 2026-06-24 | 21 | 172 | 6 | 17 | 9 | 172 |
+| 360d | 2025-12-26 | 34 | 231 | 6 | 77 | 9 | 378 |
+| last720d | 2024-12-31 | 34 | 231 | 6 | 77 | 9 | 479 |
+
+## Distribution status
+
+Reported by **6** distros on [repology.org](https://repology.org/project/whichllm). **3** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `0.6.10` | ✅ latest |
 
 ## Improve this data
 
@@ -61,4 +69,4 @@ Install metadata for whichllm lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:29:27Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T04:55:20Z._
