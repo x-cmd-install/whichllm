@@ -14,14 +14,14 @@ x install whichllm
 
 ## Code insight
 
-Total: **42,739** lines of code across **247** files in the top 5 languages.
+Total: **44,775** lines of code across **248** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 36,778 | 1,626 | 7,097 | 208 |
-| Json | 5,395 | 0 | 0 | 25 |
+| Python | 37,965 | 1,718 | 7,321 | 209 |
+| Json | 6,244 | 0 | 0 | 25 |
 | Toml | 566 | 20 | 71 | 2 |
-| Markdown | 0 | 3,347 | 979 | 12 |
+| Markdown | 0 | 3,455 | 986 | 12 |
 
 ## Source
 
@@ -30,27 +30,27 @@ Total: **42,739** lines of code across **247** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.6.10` (2026-12-07)
-- **Last commit**: 2026-12-22
+- **Latest**: `v0.6.11` (2026-12-23)
+- **Last commit**: 2026-12-23
 
 ## Popularity
 
-- **Stars**: 6,946 · **Forks**: 389 · **Open issues**: 86 · **Contributors**: 36
+- **Stars**: 6,939 · **Forks**: 389 · **Open issues**: 87 · **Contributors**: 37
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 243 · **Open PRs**: 5 · **Closed issues**: 77 · **Open issues**: 9 · **Commits**: 481
+- **Releases**: 35 · **Merged PRs**: 250 · **Open PRs**: 2 · **Closed issues**: 79 · **Open issues**: 8 · **Commits**: 500
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 21 | 5 | 0 | 4 | 10 |
-| last60d | 2026-10-24 | 12 | 144 | 5 | 3 | 6 | 126 |
-| 90d | 2026-09-24 | 14 | 149 | 5 | 6 | 9 | 137 |
-| last180d | 2026-06-26 | 20 | 182 | 5 | 17 | 9 | 173 |
-| 360d | 2025-12-28 | 34 | 242 | 5 | 77 | 9 | 379 |
-| last720d | 2025-01-02 | 34 | 242 | 5 | 77 | 9 | 481 |
+| 30d | 2026-11-24 | 2 | 28 | 2 | 2 | 3 | 26 |
+| last60d | 2026-10-25 | 13 | 151 | 2 | 5 | 5 | 142 |
+| 90d | 2026-09-25 | 15 | 156 | 2 | 8 | 8 | 153 |
+| last180d | 2026-06-27 | 21 | 189 | 2 | 18 | 8 | 189 |
+| 360d | 2025-12-29 | 35 | 249 | 2 | 79 | 8 | 395 |
+| last720d | 2025-01-03 | 35 | 249 | 2 | 79 | 8 | 500 |
 
 ## Improve this data
 
@@ -61,4 +61,4 @@ Install metadata for whichllm lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:34:38Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:38:41Z._
