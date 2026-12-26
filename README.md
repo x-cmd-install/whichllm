@@ -35,7 +35,7 @@ Total: **44,775** lines of code across **248** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,942 · **Forks**: 392 · **Open issues**: 87 · **Contributors**: 37
+- **Stars**: 6,946 · **Forks**: 394 · **Open issues**: 87 · **Contributors**: 37
 
 ## Totals (cumulative)
 
@@ -45,12 +45,20 @@ Total: **44,775** lines of code across **248** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 2 | 25 | 3 | 2 | 3 | 26 |
-| last60d | 2026-10-26 | 13 | 151 | 3 | 5 | 5 | 142 |
-| 90d | 2026-09-26 | 15 | 156 | 3 | 8 | 8 | 153 |
-| last180d | 2026-06-28 | 21 | 189 | 3 | 18 | 8 | 189 |
-| 360d | 2025-12-30 | 35 | 249 | 3 | 79 | 8 | 395 |
-| last720d | 2025-01-04 | 35 | 249 | 3 | 79 | 8 | 500 |
+| 30d | 2026-11-26 | 2 | 25 | 3 | 2 | 3 | 26 |
+| last60d | 2026-10-27 | 13 | 151 | 3 | 4 | 5 | 142 |
+| 90d | 2026-09-27 | 15 | 156 | 3 | 8 | 8 | 153 |
+| last180d | 2026-06-29 | 21 | 185 | 3 | 17 | 8 | 189 |
+| 360d | 2025-12-31 | 35 | 249 | 3 | 79 | 8 | 395 |
+| last720d | 2025-01-05 | 35 | 249 | 3 | 79 | 8 | 500 |
+
+## Distribution status
+
+Reported by **8** distros on [repology.org](https://repology.org/project/whichllm). **1** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `0.6.10` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -61,4 +69,4 @@ Install metadata for whichllm lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:27:04Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:22:44Z._
