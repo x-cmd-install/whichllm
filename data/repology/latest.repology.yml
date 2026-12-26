@@ -2,8 +2,8 @@
   srcname: whichllm
   binname: whichllm
   visiblename: whichllm
-  version: 0.6.10
-  origversion: 0.6.10-1
+  version: 0.6.11
+  origversion: 0.6.11-1
   status: newest
   summary: Auto-detect your hardware and rank local LLMs by what actually fits and performs best
   maintainers:
@@ -28,7 +28,7 @@
   visiblename: whichllm
   version: 0.6.10
   origversion: null
-  status: newest
+  status: outdated
   summary: Find the best LLM that runs on your hardware
   maintainers:
     - oytech@github
@@ -63,9 +63,33 @@
   visiblename: whichllm
   version: 0.6.10
   origversion: null
-  status: newest
+  status: outdated
   summary: Find the local LLM that actually runs and performs best on your hardware
   maintainers:
     - jaredmontoya@github
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: whichllm
+  binname: whichllm
+  visiblename: whichllm
+  version: 0.6.10
+  origversion: 0.6.10-1
+  status: outdated
+  summary: Auto-detect your hardware and rank local LLMs by what actually fits and performs best
+  maintainers:
+    - riveronvenus@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: whichllm-git
+  binname: whichllm-git
+  visiblename: whichllm-git
+  version: 0.5.7.r13.g7abe2b4
+  origversion: 0.5.7.r13.g7abe2b4-1
+  status: rolling
+  summary: Auto-detect your hardware and rank local LLMs by what actually fits and performs best
+  maintainers:
+    - riveronvenus@aur
   licenses:
     - MIT
