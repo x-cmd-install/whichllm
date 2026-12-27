@@ -26,9 +26,9 @@
   srcname: llm/whichllm
   binname: whichllm
   visiblename: whichllm
-  version: 0.6.10
+  version: 0.6.11
   origversion: null
-  status: outdated
+  status: newest
   summary: Find the best LLM that runs on your hardware
   maintainers:
     - oytech@github
@@ -73,9 +73,9 @@
   srcname: whichllm
   binname: whichllm
   visiblename: whichllm
-  version: 0.6.10
-  origversion: 0.6.10-1
-  status: outdated
+  version: 0.6.11
+  origversion: 0.6.11-1
+  status: newest
   summary: Auto-detect your hardware and rank local LLMs by what actually fits and performs best
   maintainers:
     - riveronvenus@aur
