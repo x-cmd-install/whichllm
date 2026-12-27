@@ -35,26 +35,26 @@ Total: **44,775** lines of code across **248** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,946 · **Forks**: 394 · **Open issues**: 87 · **Contributors**: 37
+- **Stars**: 6,953 · **Forks**: 396 · **Open issues**: 89 · **Contributors**: 37
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 250 · **Open PRs**: 3 · **Closed issues**: 79 · **Open issues**: 8 · **Commits**: 500
+- **Releases**: 35 · **Merged PRs**: 250 · **Open PRs**: 4 · **Closed issues**: 79 · **Open issues**: 10 · **Commits**: 500
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 2 | 25 | 3 | 2 | 3 | 26 |
-| last60d | 2026-10-27 | 13 | 151 | 3 | 4 | 5 | 142 |
-| 90d | 2026-09-27 | 15 | 156 | 3 | 8 | 8 | 153 |
-| last180d | 2026-06-29 | 21 | 185 | 3 | 17 | 8 | 189 |
-| 360d | 2025-12-31 | 35 | 249 | 3 | 79 | 8 | 395 |
-| last720d | 2025-01-05 | 35 | 249 | 3 | 79 | 8 | 500 |
+| 30d | 2026-11-27 | 2 | 25 | 4 | 2 | 4 | 26 |
+| last60d | 2026-10-28 | 13 | 139 | 4 | 4 | 7 | 142 |
+| 90d | 2026-09-28 | 15 | 156 | 4 | 8 | 10 | 153 |
+| last180d | 2026-06-30 | 20 | 184 | 4 | 17 | 10 | 189 |
+| 360d | 2026-01-01 | 35 | 249 | 4 | 79 | 10 | 395 |
+| last720d | 2025-01-06 | 35 | 249 | 4 | 79 | 10 | 500 |
 
 ## Distribution status
 
-Reported by **8** distros on [repology.org](https://repology.org/project/whichllm). **1** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+Reported by **8** distros on [repology.org](https://repology.org/project/whichllm). **3** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -69,4 +69,4 @@ Install metadata for whichllm lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:22:44Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:09:28Z._
