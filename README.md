@@ -35,22 +35,22 @@ Total: **44,775** lines of code across **248** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,954 · **Forks**: 398 · **Open issues**: 89 · **Contributors**: 37
+- **Stars**: 6,956 · **Forks**: 398 · **Open issues**: 90 · **Contributors**: 37
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 250 · **Open PRs**: 6 · **Closed issues**: 79 · **Open issues**: 10 · **Commits**: 500
+- **Releases**: 35 · **Merged PRs**: 250 · **Open PRs**: 9 · **Closed issues**: 79 · **Open issues**: 11 · **Commits**: 500
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 2 | 25 | 5 | 2 | 4 | 26 |
-| last60d | 2026-10-29 | 11 | 112 | 6 | 4 | 7 | 67 |
-| 90d | 2026-09-29 | 15 | 156 | 6 | 8 | 10 | 144 |
-| last180d | 2026-07-01 | 20 | 184 | 6 | 17 | 10 | 184 |
-| 360d | 2026-01-02 | 35 | 249 | 6 | 79 | 10 | 395 |
-| last720d | 2025-01-07 | 35 | 249 | 6 | 79 | 10 | 500 |
+| 30d | 2026-11-29 | 2 | 25 | 8 | 2 | 5 | 26 |
+| last60d | 2026-10-30 | 11 | 107 | 9 | 4 | 8 | 67 |
+| 90d | 2026-09-30 | 15 | 156 | 9 | 8 | 11 | 144 |
+| last180d | 2026-07-02 | 20 | 184 | 9 | 17 | 11 | 184 |
+| 360d | 2026-01-03 | 35 | 249 | 9 | 79 | 11 | 395 |
+| last720d | 2025-01-08 | 35 | 249 | 9 | 79 | 11 | 500 |
 
 ## Distribution status
 
@@ -69,4 +69,4 @@ Install metadata for whichllm lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T05:41:31Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T06:40:59Z._
