@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.6.12"
   latestRelease: "v0.6.12"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:08:45Z
+  collectedAt: 2027-01-02T05:38:00Z
 timeline:
   created: 2026-03-04
   lastCommit: 2026-12-30
@@ -15,76 +15,76 @@ timeline:
   lastRelease: 2026-12-30
   lastPrerelease: 
 popularity:
-  star: 6966
+  star: 6970
   watcher: 22
-  fork: 401
+  fork: 402
   release: 36
   contributor: 42
-  pullRequest: 282
-  issue: 90
+  pullRequest: 284
+  issue: 91
 language:
   Python: 1669519
   Tape: 1400
 totalBytes: 1670919
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 3
     mergedPR: 40
-    openPR: 2
+    openPR: 4
     closedIssue: 5
-    openIssue: 2
+    openIssue: 3
     commit: 43
   last60d:
-    since: 2026-11-02
-    release: 12
-    mergedPR: 93
-    openPR: 3
+    since: 2026-11-03
+    release: 11
+    mergedPR: 83
+    openPR: 5
     closedIssue: 6
     openIssue: 5
     commit: 84
   last90d:
-    since: 2026-10-03
-    release: 16
-    mergedPR: 170
-    openPR: 3
+    since: 2026-10-04
+    release: 15
+    mergedPR: 169
+    openPR: 5
     closedIssue: 9
-    openIssue: 7
+    openIssue: 8
     commit: 161
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 20
     mergedPR: 198
-    openPR: 3
+    openPR: 5
     closedIssue: 20
-    openIssue: 8
+    openIssue: 9
     commit: 201
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 36
     mergedPR: 264
-    openPR: 3
+    openPR: 5
     closedIssue: 82
-    openIssue: 8
+    openIssue: 9
     commit: 412
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 36
     mergedPR: 264
-    openPR: 3
+    openPR: 5
     closedIssue: 82
-    openIssue: 8
+    openIssue: 9
     commit: 522
 total:
   release: 36
   mergedPR: 265
-  openPR: 3
+  openPR: 5
   closedIssue: 82
-  openIssue: 8
+  openIssue: 9
   commit: 522
 ---
 path: /home/runner/.x-repo/github.com/Andyyyy64/whichllm
-collectedAt: 2027-01-01T06:08:47Z
+collectedAt: 2027-01-02T05:38:02Z
 loc:
   Python:
     code: 38855
